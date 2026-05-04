@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="description" content="Learn American Sign Language with an AI-powered assistant. Interactive lessons, translation tools, and gamified progress tracking." />
+  <meta name="theme-color" content="#0a0a1a" />
+  <title>SignPath — Learn Sign Language</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="loader-icon">🤟</div>
+      <div class="loader-title">SignPath</div>
+      <div class="loader-sub">American Sign Language</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <div id="app" class="app-container" style="display:none;">
+    <main id="page-content" class="page-content"></main>
+    <nav id="bottom-nav" class="bottom-nav">
+      <button class="nav-item active" data-page="home" id="nav-home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button class="nav-item" data-page="learning" id="nav-learning">
+        <span class="nav-icon">🎓</span>
+        <span class="nav-label">Learn</span>
+      </button>
+      <button class="nav-item" data-page="translate" id="nav-translate">
+        <span class="nav-icon">🔄</span>
+        <span class="nav-label">Translate</span>
+      </button>
+      <button class="nav-item" data-page="progress" id="nav-progress">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Progress</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
